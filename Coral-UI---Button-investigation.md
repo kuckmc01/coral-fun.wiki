@@ -1,7 +1,7 @@
 #Important Stuff
 ##Completely Override Editor
 If you want to totally override the editor you can find the editor here:
-/libs/cq/gui/components/authoring/editor
+`/libs/cq/gui/components/authoring/editor` <br>
 This includes the jsps for rendering the editor
 * body.jsp
 * head.jsp
