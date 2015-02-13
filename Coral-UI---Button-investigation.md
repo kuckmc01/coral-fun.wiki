@@ -7,6 +7,7 @@ This includes the jsps for rendering the editor
 * head.jsp
 * includeCssLibs.jsp
 * includeJsLibs.jsp
+<br>
 One thing I want to point out is inside the include*Libs.jsp we see [<ui:includeClientLib](http://docs.adobe.com/docs/en/cq/current/javadoc/com/adobe/granite/ui/tags/IncludeClientLibraryTag.html)
 this is the new way of including client libraries instead of [<cq:includeClientLib](http://docs.adobe.com/docs/en/cq/5-6/javadoc/com/day/cq/wcm/tags/IncludeClientLibraryTag.html) which is now deprecated.  I am not sure if <cq:includeClientLib will be supported in AEM 6.1. 
 
