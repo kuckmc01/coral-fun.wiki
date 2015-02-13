@@ -22,9 +22,11 @@ Clientslibs location:
 1. **Copied** `/libs/wcm/jcr_root/core/content/editor` **node to** `/apps/wcm/jcr_root/core/content/editor`
 * specifically changed `/apps/wcm/jcr_root/core/content/editor/jcr:content/content/items/content/header/items/headerbar`
 * copied pageinfo and pageinfopopover and changed the name to myflag and myflagpopover
-* changed property icon to icon-flag <br>
+* changed property icon to icon-flag
+
 **Result:** a flag link/button in the Global bar
-<br>
+
+
 ### Adding image icon to link instead of ootb icons
 Icon is from http://www.iconarchive.com/artist/artua.html
 1. **Copied** `/libs/granite/ui/components/foundation/hyperlink/hyperlink.jsp` **file to** `/apps/granite/ui/components/foundation/hyperlink/hyperlink.jsp`
