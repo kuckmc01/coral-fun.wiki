@@ -10,26 +10,29 @@ This includes the jsps for rendering the editor
 <br>
 One thing I want to point out is inside the include*Libs.jsp we see [<ui:includeClientLib](http://docs.adobe.com/docs/en/cq/current/javadoc/com/adobe/granite/ui/tags/IncludeClientLibraryTag.html)
 this is the new way of including client libraries instead of [<cq:includeClientLib](http://docs.adobe.com/docs/en/cq/5-6/javadoc/com/day/cq/wcm/tags/IncludeClientLibraryTag.html) which is now deprecated.  I am not sure if <cq:includeClientLib will be supported in AEM 6.1. 
-
-
-looking at the page information button in the geometrixx media english page
-
-pageinfo is the node of type granite/ui/components/foundation/hyperlink this seems to just be a jsp file for an anchor tag <a>
-
-
+Clientslibs location:
 /libs/cq/gui/components/authoring/clientlibs/editor
-
-
+##Override just the headerbar
+/libs/cq/gui/components/authoring/headerbar
 /libs/cq/gui/components/authoring/clientlibs/editor/js/ui/ui.globalBar.js
 
 #Custom Page Action 
 ##Attempting to modify Global bar (headerbar)
-1. **Copied** /libs/wcm/jcr_root/core/content/editor **node to** /apps/wcm/jcr_root/core/content/editor
-* specified changed /apps/wcm/jcr_root/core/content/editor/jcr:content/content/items/content/header/items/headerbar
+###Creating new link/button
+1. **Copied** `/libs/wcm/jcr_root/core/content/editor` **node to** `/apps/wcm/jcr_root/core/content/editor`
+* specifically changed `/apps/wcm/jcr_root/core/content/editor/jcr:content/content/items/content/header/items/headerbar`
 * copied pageinfo and pageinfopopover and changed the name to myflag and myflagpopover
 * changed property icon to icon-flag
-**Result:** a flag button in the Global bar
-/libs/cq/gui/components/authoring/headerbar
+**Result:** a flag link/button in the Global bar
+###Adding image icon to link instead of ootb icons
+Icon is from http://www.iconarchive.com/artist/artua.html
+1. **Copied** `/libs/granite/ui/components/foundation/hyperlink/hyperlink.jsp` **file to** `/apps/granite/ui/components/foundation/hyperlink/hyperlink.jsp`
+2. Added a way for images to be picked up.  By default when you add
+
+`String imagePath = cfg.get("imagePath",String.class);`
+`String imageClass = cfg.get("imageClass",cfg.get("id","link")+"-image-icon");`
+
+/libs/granite/ui/components/foundation/hyperlink/hyperlink
 **References:**
 http://www.slideshare.net/DamienAntipa/cqgems slides 41 - 42
 http://docs.adobe.com/docs/en/aem/6-0/develop/extending/customizing-page-authoring-touch.html
