@@ -28,7 +28,7 @@ Clientslibs location:
 ### Adding image icon to link instead of ootb icons
 Icon is from http://www.iconarchive.com/artist/artua.html
 1. **Copied** `/libs/granite/ui/components/foundation/hyperlink/hyperlink.jsp` **file to** `/apps/granite/ui/components/foundation/hyperlink/hyperlink.jsp`
-2. Added a way for images to be picked up.  By default when you add
+2. Added a way for images to be picked up.  By default adding icons is the only option.  
 
 `String imagePath = cfg.get("imagePath",String.class);`
 `String imageClass = cfg.get("imageClass",cfg.get("id","link")+"-image-icon");`
