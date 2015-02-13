@@ -16,15 +16,16 @@ Clientslibs location:
 /libs/cq/gui/components/authoring/headerbar
 /libs/cq/gui/components/authoring/clientlibs/editor/js/ui/ui.globalBar.js
 
-#Custom Page Action 
-##Attempting to modify Global bar (headerbar)
-###Creating new link/button
+# Custom Page Action 
+## Attempting to modify Global bar (headerbar)
+### Creating new link/button
 1. **Copied** `/libs/wcm/jcr_root/core/content/editor` **node to** `/apps/wcm/jcr_root/core/content/editor`
 * specifically changed `/apps/wcm/jcr_root/core/content/editor/jcr:content/content/items/content/header/items/headerbar`
 * copied pageinfo and pageinfopopover and changed the name to myflag and myflagpopover
-* changed property icon to icon-flag
+* changed property icon to icon-flag <br>
 **Result:** a flag link/button in the Global bar
-###Adding image icon to link instead of ootb icons
+<br>
+### Adding image icon to link instead of ootb icons
 Icon is from http://www.iconarchive.com/artist/artua.html
 1. **Copied** `/libs/granite/ui/components/foundation/hyperlink/hyperlink.jsp` **file to** `/apps/granite/ui/components/foundation/hyperlink/hyperlink.jsp`
 2. Added a way for images to be picked up.  By default when you add
