@@ -34,10 +34,13 @@ Icon is from http://www.iconarchive.com/artist/artua.html
 2. Added a way for images to be picked up.  By default adding icons is the only option, there icons are from a list of optional icons.  The css class names are located at /etc/clientlibs/granite/coralui2/css/coral.css
 Here is some more icons not sure if they are used: /libs/granite/ui/clientlibs/legacy/bootstrap/source/img/glyphicons-halflings.png
 3.  Added the following two lines:
+
 `String imagePath = cfg.get("imagePath",String.class);`
 `String imageClass = cfg.get("imageClass",cfg.get("id","link")+"-image-icon");`
+
 this code makes is possible to add a property of imagePath or imageClass that will be picked up
 by this piece of code.  So basically if icon is empty or blank then it will use the image, in this case the image path is the absolute path.
+
    `if (icon != null  && icon.length() > 0) {
         %><i class="coral-Icon <%= cmp.getIconClass(icon) %> coral-Icon--size<%= iconSize %>"></i> <%
     }else{
