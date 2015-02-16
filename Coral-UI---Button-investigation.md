@@ -33,11 +33,20 @@ Icon is from http://www.iconarchive.com/artist/artua.html
 1. **Copied** `/libs/granite/ui/components/foundation/hyperlink/hyperlink.jsp` **file to** `/apps/granite/ui/components/foundation/hyperlink/hyperlink.jsp`
 2. Added a way for images to be picked up.  By default adding icons is the only option, there icons are from a list of optional icons.  The css class names are located at /etc/clientlibs/granite/coralui2/css/coral.css
 Here is some more icons not sure if they are used: /libs/granite/ui/clientlibs/legacy/bootstrap/source/img/glyphicons-halflings.png
-
+3.  Added the following two lines:
 `String imagePath = cfg.get("imagePath",String.class);`
 `String imageClass = cfg.get("imageClass",cfg.get("id","link")+"-image-icon");`
+this code makes is possible to add a property of imagePath or imageClass that will be picked up
+by this piece of code.  So basically if icon is empty or blank then it will use the image, in this case the image path is the absolute path.
+   `if (icon != null  && icon.length() > 0) {
+        %><i class="coral-Icon <%= cmp.getIconClass(icon) %> coral-Icon--size<%= iconSize %>"></i> <%
+    }else{
+    	if( imagePath != null){
+    		%><img src="<%=imagePath%>" class="<%=imageClass%>" /><%
+    	}
+    }`
 
-/libs/granite/ui/components/foundation/hyperlink/hyperlink
+
 **References:**
 http://www.slideshare.net/DamienAntipa/cqgems slides 41 - 42
 http://docs.adobe.com/docs/en/aem/6-0/develop/extending/customizing-page-authoring-touch.html
