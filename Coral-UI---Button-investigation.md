@@ -41,13 +41,13 @@ Here is some more icons not sure if they are used: /libs/granite/ui/clientlibs/l
 this code makes is possible to add a property of imagePath or imageClass that will be picked up
 by this piece of code.  So basically if icon is empty or blank then it will use the image, in this case the image path is the absolute path.
 
-`   `if (icon != null  && icon.length() > 0) {`
+`    if (icon != null  && icon.length() > 0) {`
         `%><i class="coral-Icon <%= cmp.getIconClass(icon) %> coral-Icon--size<%= iconSize %>"></i> <%`
     `}else{`
     	`if( imagePath != null){`
     		`%><img src="<%=imagePath%>" class="<%=imageClass%>" /><%`
     	`}`
-    `}``
+    `}`
 
 
 **References:**
