@@ -43,7 +43,7 @@ String imageClass = cfg.get("imageClass",cfg.get("id","link")+"-image-icon");
 This code makes it possible to add a property of imagePath or imageClass that will be picked up
 by this piece of code.  So basically if icon is empty or blank then it will use the image, in this case the image path is the absolute path.
 
-
+![slide1](https://cloud.githubusercontent.com/assets/2645263/6237242/01983674-b6bf-11e4-9c7d-8e23caaf5016.jpg)
 
 ```java
     if (icon != null  && icon.length() > 0) {
