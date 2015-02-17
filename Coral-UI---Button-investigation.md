@@ -40,7 +40,7 @@ String imagePath = cfg.get("imagePath",String.class);
 String imageClass = cfg.get("imageClass",cfg.get("id","link")+"-image-icon");
 ```
 
-this code makes is possible to add a property of imagePath or imageClass that will be picked up
+This code makes is possible to add a property of imagePath or imageClass that will be picked up
 by this piece of code.  So basically if icon is empty or blank then it will use the image, in this case the image path is the absolute path.
 
 ```java
@@ -52,6 +52,8 @@ by this piece of code.  So basically if icon is empty or blank then it will use 
     	}
     }
 ```
+
+
 
 **References:**
 http://www.slideshare.net/DamienAntipa/cqgems slides 41 - 42
