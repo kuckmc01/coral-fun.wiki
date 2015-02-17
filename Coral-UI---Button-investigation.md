@@ -43,6 +43,8 @@ String imageClass = cfg.get("imageClass",cfg.get("id","link")+"-image-icon");
 This code makes is possible to add a property of imagePath or imageClass that will be picked up
 by this piece of code.  So basically if icon is empty or blank then it will use the image, in this case the image path is the absolute path.
 
+![](https://www.dropbox.com/s/qx7kz43ooopq0yx/Slide1.jpg?dl=0)
+
 ```java
     if (icon != null  && icon.length() > 0) {
         %><i class="coral-Icon <%= cmp.getIconClass(icon) %> coral-Icon--size<%= iconSize %>"></i> <%
@@ -53,8 +55,17 @@ by this piece of code.  So basically if icon is empty or blank then it will use 
     }
 ```
 
+# Custom Edit Bar Action
+There are two ways to create custom edit bar actions.  The first can be found at https://github.com/Adobe-Marketing-Cloud/aem-authoring-extension-toolbar-screenshot.  This way adds the function to <strong>all</strong> edit bars.
+The second adds it only to the component.
+
+## Edit Bar Action for all components
+
+
+## Edit Bar Action for only one component
 
 
 **References:**
 http://www.slideshare.net/DamienAntipa/cqgems slides 41 - 42
 http://docs.adobe.com/docs/en/aem/6-0/develop/extending/customizing-page-authoring-touch.html
+https://github.com/Adobe-Marketing-Cloud/aem-authoring-extension-toolbar-screenshot
