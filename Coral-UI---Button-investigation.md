@@ -69,7 +69,7 @@ android folder contains .content.xml
           categories="[cq.authoring.editor.hook]"/>
 ```
 js folder contains toolbar.android.js
-The key thing to point out is ''' author.EditorFrame.editableToolbar.registerAction('ANDROID', actionDef); ''' this is how the item is persisted.
+The key thing to point out is: ''' author.EditorFrame.editableToolbar.registerAction('ANDROID', actionDef); ''' this is how the item is persisted.
 
 ## Edit Bar Action for only one component
 For this method create a component then under the component create a cq:editConfig node then under that create cq:actionConfigs node then under that create another node the name doesn't matter.
@@ -89,7 +89,9 @@ Toolbar.js is located at /libs/cq/gui/components/authoring/clientlibs/editor/js/
 Editable.js is located at /libs/cq/gui/components/authoring/clientlibs/editor/js/model/Editable.js
 My method for testing this was through the console in the chrome browser.
 1. Get the editable's dom element (cq)
-'''javascript var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='/content/geometrixx-media/en/jcr:content/grid-12-par/*']") '''
+'''javascript 
+var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='/content/geometrixx-media/en/jcr:content/grid-12-par/*']") 
+'''
 2. create the actionDefinition
 '''javasript
     var actionDef = {
@@ -105,9 +107,13 @@ My method for testing this was through the console in the chrome browser.
     };
 '''
 3. Convert the dom to an Editable object
-'''javascript var editable = Granite.author.edit.createEditable(myEditable); '''
+'''javascript 
+var editable = Granite.author.edit.createEditable(myEditable); 
+'''
 4. Add the button and action to the editable
-'''javascript Granite.author.EditorFrame.editableToolbar.appendButton(myEditable,'MYBUTTON',actionDef); '''
+'''javascript 
+Granite.author.EditorFrame.editableToolbar.appendButton(myEditable,'MYBUTTON',actionDef); 
+'''
 
 **Result: ** I see the icon in the component's edit bar but when I click it I get a path of undefined error.  So I am not sure what I'm missing.
 
