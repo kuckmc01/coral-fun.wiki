@@ -93,12 +93,20 @@ The important players look like Toolbar.js, edit.Toolbar.js, Editable.js, edit.j
 <table>
 
 My method for testing this was through the console in the chrome browser.
-
-1. Get the editable's dom element (cq)
-
+<ol>
+<li> Get the editable's dom element (cq)
+<pre></pre>
 '''javascript 
 var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='/content/geometrixx-media/en/jcr:content/grid-12-par/*']") 
 '''
+</li>
+<li>
+<pre></pre>
+</li>
+</ol>
+
+
+
 2. create the actionDefinition
 
 '''javasript
