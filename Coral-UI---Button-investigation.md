@@ -112,7 +112,7 @@ var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='
 ```javascript
 var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='/content/geometrixx-media/en/jcr:content/grid-12-par/*']");
 ```
-2. create the actionDefinition
+`2.` create the actionDefinition
 
 ```javasript
     var actionDef = {
@@ -139,7 +139,7 @@ var editable = Granite.author.edit.createEditable(myEditable);
 Granite.author.EditorFrame.editableToolbar.appendButton(myEditable,'MYBUTTON',actionDef); 
 ```
 
-**Result: ** I see the icon in the component's edit bar but when I click it I get a path of undefined error.  So I am not sure what I'm missing.
+**Result:** I see the icon in the component's edit bar but when I click it I get a path of undefined error.  So I am not sure what I'm missing.
 
 ##Multi-selection
 **References:**
