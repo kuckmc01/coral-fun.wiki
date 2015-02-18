@@ -112,7 +112,7 @@ var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='
 ```javascript
 var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='/content/geometrixx-media/en/jcr:content/grid-12-par/*']");
 ```
-\2. create the actionDefinition
+ 2. create the actionDefinition
 
 ```javasript
     var actionDef = {
