@@ -83,11 +83,17 @@ Looking at the image below we can see the similarities between the two approache
 <hr>
 I was trying to figure out how to create the edit bar action but with only one component and dynamically.
 
+<table>
+<tr><td></td></tr>
+<tr><td></td></tr>
+<table>
 The important players look like Toolbar.js, edit.Toolbar.js, Editable.js, edit.js, and maybe edit.action.js
 The edit.* files are located at /libs/cq/gui/components/authoring/clientlibs/editor/js/edit
 Toolbar.js is located at /libs/cq/gui/components/authoring/clientlibs/editor/js/ui/Toolbar.js
 Editable.js is located at /libs/cq/gui/components/authoring/clientlibs/editor/js/model/Editable.js
+
 My method for testing this was through the console in the chrome browser.
+
 1. Get the editable's dom element (cq)
 
 '''javascript 
