@@ -42,7 +42,7 @@ String imageClass = cfg.get("imageClass",cfg.get("id","link")+"-image-icon");
 This code makes it possible to add a property of imagePath or imageClass that will be picked up
 by this piece of code.  So basically if icon is empty or blank then it will use the image, in this case the image path is the absolute path.
 ![slide1](https://cloud.githubusercontent.com/assets/2645263/6237242/01983674-b6bf-11e4-9c7d-8e23caaf5016.jpg)
-
+Here is the code that picks up the image:
 ```java
     if (icon != null  && icon.length() > 0) {
         %><i class="coral-Icon <%= cmp.getIconClass(icon) %> coral-Icon--size<%= iconSize %>"></i> <%
@@ -69,7 +69,7 @@ android folder contains .content.xml
           categories="[cq.authoring.editor.hook]"/>
 ```
 js folder contains toolbar.android.js
-
+The key thing to point out is ''' author.EditorFrame.editableToolbar.registerAction('ANDROID', actionDef); ''' this is how the item is persisted.
 
 ## Edit Bar Action for only one component
 For this method create a component then under the component create a cq:editConfig node then under that create cq:actionConfigs node then under that create another node the name doesn't matter.
@@ -77,6 +77,9 @@ Add properties to the last node:
 * handler - javascript function for action when clicked
 * icon - ie coral-Icon--gear
 * text - the hover text
+
+
+
 
 **References:**
 http://www.slideshare.net/DamienAntipa/cqgems slides 41 - 42
