@@ -78,9 +78,40 @@ Add properties to the last node:
 * icon - ie coral-Icon--gear
 * text - the hover text
 
+Looking at the image below we can see the similarities between the two approaches:
+![custom ui](https://cloud.githubusercontent.com/assets/2645263/6251730/9179d62c-b763-11e4-9d46-c474f8a3794a.jpg)
+<hr>
+I was trying to figure out how to create the edit bar action but with only one component and dynamically.
 
+The important players look like Toolbar.js, edit.Toolbar.js, Editable.js, edit.js, and maybe edit.action.js
+The edit.* files are located at /libs/cq/gui/components/authoring/clientlibs/editor/js/edit
+Toolbar.js is located at /libs/cq/gui/components/authoring/clientlibs/editor/js/ui/Toolbar.js
+Editable.js is located at /libs/cq/gui/components/authoring/clientlibs/editor/js/model/Editable.js
+My method for testing this was through the console in the chrome browser.
+1. Get the editable's dom element (cq)
+'''var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='/content/geometrixx-media/en/jcr:content/grid-12-par/*']")'''
+2. create the actionDefinition
+'''
+    var actionDef = {
+        icon: 'coral-Icon--android',
+        text: Granite.I18n.get('Android,'),
+        handler: function (editable, param, target) { // will be called on click
+        	$('#ContentFrame').contents().find('div.media-page-content')
+        	.css('background-image','url(https://rajitha4.files.wordpress.com/2014/11/android.png)');
 
+        },
+        trueisNonMulti: true
 
+    };
+'''
+3. Convert the dom to an Editable object
+'''var editable = Granite.author.edit.createEditable(myEditable);'''
+4. Add the button and action to the editable
+'''Granite.author.EditorFrame.editableToolbar.appendButton(myEditable,'MYBUTTON',actionDef);'''
+
+**Result: ** I see the icon in the component's edit bar but when I click it I get a path of undefined error.  So I am not sure what I'm missing.
+
+##Multi-selection
 **References:**
 http://www.slideshare.net/DamienAntipa/cqgems slides 41 - 42
 http://docs.adobe.com/docs/en/aem/6-0/develop/extending/customizing-page-authoring-touch.html
