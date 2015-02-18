@@ -89,9 +89,9 @@ Toolbar.js is located at /libs/cq/gui/components/authoring/clientlibs/editor/js/
 Editable.js is located at /libs/cq/gui/components/authoring/clientlibs/editor/js/model/Editable.js
 My method for testing this was through the console in the chrome browser.
 1. Get the editable's dom element (cq)
-'''var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='/content/geometrixx-media/en/jcr:content/grid-12-par/*']")'''
+'''javascript var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='/content/geometrixx-media/en/jcr:content/grid-12-par/*']") '''
 2. create the actionDefinition
-'''
+'''javasript
     var actionDef = {
         icon: 'coral-Icon--android',
         text: Granite.I18n.get('Android,'),
@@ -105,9 +105,9 @@ My method for testing this was through the console in the chrome browser.
     };
 '''
 3. Convert the dom to an Editable object
-'''var editable = Granite.author.edit.createEditable(myEditable);'''
+'''javascript var editable = Granite.author.edit.createEditable(myEditable); '''
 4. Add the button and action to the editable
-'''Granite.author.EditorFrame.editableToolbar.appendButton(myEditable,'MYBUTTON',actionDef);'''
+'''javascript Granite.author.EditorFrame.editableToolbar.appendButton(myEditable,'MYBUTTON',actionDef); '''
 
 **Result: ** I see the icon in the component's edit bar but when I click it I get a path of undefined error.  So I am not sure what I'm missing.
 
