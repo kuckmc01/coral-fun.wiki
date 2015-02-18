@@ -93,19 +93,6 @@ The important players look like Toolbar.js, edit.Toolbar.js, Editable.js, edit.j
 <table>
 
 My method for testing this was through the console in the chrome browser.
-<ol>
-<li>  (cq)
-<pre>
-var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='/content/geometrixx-media/en/jcr:content/grid-12-par/*']");
-</pre>
-</li>
-<li>
-<pre></pre>
-</li>
-<li>
-<pre></pre>
-</li>
-</ol>
 
 `1.` Get the editable's dom element (cq)
 
