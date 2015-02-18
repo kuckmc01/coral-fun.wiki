@@ -94,7 +94,7 @@ The important players look like Toolbar.js, edit.Toolbar.js, Editable.js, edit.j
 
 My method for testing this was through the console in the chrome browser.
 <ol>
-<li> Get the editable's dom element (cq)
+<li>  (cq)
 <pre>
 var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='/content/geometrixx-media/en/jcr:content/grid-12-par/*']");
 </pre>
@@ -107,11 +107,14 @@ var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='
 </li>
 </ol>
 
+1. Get the editable's dom element (cq)
 
+```javascript
+var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='/content/geometrixx-media/en/jcr:content/grid-12-par/*']");
+```
+2. create the actionDefinition
 
- create the actionDefinition
-
-'''javasript
+```javasript
     var actionDef = {
         icon: 'coral-Icon--android',
         text: Granite.I18n.get('Android,'),
@@ -123,17 +126,18 @@ var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='
         trueisNonMulti: true
 
     };
-'''
- Convert the dom to an Editable object
+```
+3. Convert the dom to an Editable object
 
-'''javascript 
+```javascript 
 var editable = Granite.author.edit.createEditable(myEditable); 
-'''
- Add the button and action to the editable
+```
 
-'''javascript 
+4. Add the button and action to the editable
+
+```javascript 
 Granite.author.EditorFrame.editableToolbar.appendButton(myEditable,'MYBUTTON',actionDef); 
-'''
+```
 
 **Result: ** I see the icon in the component's edit bar but when I click it I get a path of undefined error.  So I am not sure what I'm missing.
 
