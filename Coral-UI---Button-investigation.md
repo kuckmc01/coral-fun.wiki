@@ -109,7 +109,7 @@ var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='
 
 
 
-2. create the actionDefinition
+ create the actionDefinition
 
 '''javasript
     var actionDef = {
@@ -124,12 +124,12 @@ var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='
 
     };
 '''
-3. Convert the dom to an Editable object
+ Convert the dom to an Editable object
 
 '''javascript 
 var editable = Granite.author.edit.createEditable(myEditable); 
 '''
-4. Add the button and action to the editable
+ Add the button and action to the editable
 
 '''javascript 
 Granite.author.EditorFrame.editableToolbar.appendButton(myEditable,'MYBUTTON',actionDef); 
