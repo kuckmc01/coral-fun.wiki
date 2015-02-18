@@ -26,7 +26,6 @@ Clientslibs location:
 
 **Result:** a flag link/button in the Global bar
 
-
 ### Adding image icon to link instead of ootb icons
 Icon is from http://www.iconarchive.com/artist/artua.html
 
@@ -42,7 +41,6 @@ String imageClass = cfg.get("imageClass",cfg.get("id","link")+"-image-icon");
 
 This code makes it possible to add a property of imagePath or imageClass that will be picked up
 by this piece of code.  So basically if icon is empty or blank then it will use the image, in this case the image path is the absolute path.
-
 ![slide1](https://cloud.githubusercontent.com/assets/2645263/6237242/01983674-b6bf-11e4-9c7d-8e23caaf5016.jpg)
 
 ```java
@@ -60,12 +58,28 @@ There are two ways to create custom edit bar actions.  The first can be found at
 The second adds it only to the component.
 
 ## Edit Bar Action for all components
+The folders created 
+``` /authoring/ext/toolbar/android ``` (I do not know if this is required)
+``` /authoring/ext/toolbar/android/js ```
+android folder contains .content.xml 
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:jcr="http://www.jcp.org/jcr/1.0"
+          jcr:primaryType="cq:ClientLibraryFolder"
+          categories="[cq.authoring.editor.hook]"/>
+```
+js folder contains toolbar.android.js
 
 
 ## Edit Bar Action for only one component
-
+For this method create a component then under the component create a cq:editConfig node then under that create cq:actionConfigs node then under that create another node the name doesn't matter.
+Add properties to the last node:
+* handler - javascript function for action when clicked
+* icon - ie coral-Icon--gear
+* text - the hover text
 
 **References:**
 http://www.slideshare.net/DamienAntipa/cqgems slides 41 - 42
 http://docs.adobe.com/docs/en/aem/6-0/develop/extending/customizing-page-authoring-touch.html
 https://github.com/Adobe-Marketing-Cloud/aem-authoring-extension-toolbar-screenshot
+http://docs.adobe.com/docs/en/cq/current/developing/components.html
