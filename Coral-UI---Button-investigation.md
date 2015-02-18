@@ -107,12 +107,12 @@ var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='
 </li>
 </ol>
 
-1. Get the editable's dom element (cq)
+`1.` Get the editable's dom element (cq)
 
 ```javascript
 var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='/content/geometrixx-media/en/jcr:content/grid-12-par/*']");
 ```
- 2. create the actionDefinition
+ `2.` Create the actionDefinition
 
 ```javasript
     var actionDef = {
@@ -127,13 +127,13 @@ var domEditable = Granite.author.ContentFrame.getDocument().find("cq[data-path='
 
     };
 ```
-3. Convert the dom to an Editable object
+`3.` Convert the dom to an Editable object
 
 ```javascript 
 var editable = Granite.author.edit.createEditable(myEditable); 
 ```
 
-4. Add the button and action to the editable
+`4.` Add the button and action to the editable
 
 ```javascript 
 Granite.author.EditorFrame.editableToolbar.appendButton(myEditable,'MYBUTTON',actionDef); 
@@ -142,6 +142,9 @@ Granite.author.EditorFrame.editableToolbar.appendButton(myEditable,'MYBUTTON',ac
 **Result:** I see the icon in the component's edit bar but when I click it I get a path of undefined error.  So I am not sure what I'm missing.
 
 ##Multi-selection
+
+### TO DO: Research ###
+
 **References:**
 http://www.slideshare.net/DamienAntipa/cqgems slides 41 - 42
 http://docs.adobe.com/docs/en/aem/6-0/develop/extending/customizing-page-authoring-touch.html
